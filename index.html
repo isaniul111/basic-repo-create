@@ -1,9 +1,10 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Modern Dark Website</title>
+<title>Dark Theme Website</title>
 
 <style>
 
@@ -17,10 +18,9 @@ font-family:Arial, Helvetica, sans-serif;
 body{
 background:#0f172a;
 color:#e5e7eb;
-line-height:1.6;
 }
 
-/* NAVBAR */
+/* Navbar */
 
 nav{
 display:flex;
@@ -29,8 +29,6 @@ align-items:center;
 padding:20px 60px;
 background:#020617;
 border-bottom:1px solid #1e293b;
-position:sticky;
-top:0;
 }
 
 .logo{
@@ -49,14 +47,14 @@ nav ul li a{
 text-decoration:none;
 color:#cbd5f5;
 font-size:16px;
-transition:.3s;
+transition:0.3s;
 }
 
 nav ul li a:hover{
 color:#38bdf8;
 }
 
-/* HERO */
+/* Hero Section */
 
 .hero{
 height:90vh;
@@ -66,26 +64,22 @@ align-items:center;
 flex-direction:column;
 text-align:center;
 padding:20px;
-background:linear-gradient(135deg,#020617,#0f172a);
 }
 
 .hero h1{
 font-size:60px;
-margin-bottom:20px;
-}
-
-.hero span{
-color:#38bdf8;
+margin-bottom:15px;
+color:white;
 }
 
 .hero p{
-max-width:650px;
+max-width:600px;
 font-size:18px;
 color:#94a3b8;
-margin-bottom:35px;
+margin-bottom:30px;
 }
 
-/* BUTTON */
+/* Buttons */
 
 .buttons{
 display:flex;
@@ -93,12 +87,12 @@ gap:20px;
 }
 
 .btn{
-padding:14px 30px;
+padding:12px 28px;
 border-radius:30px;
 border:none;
 font-size:16px;
 cursor:pointer;
-transition:.3s;
+transition:0.3s;
 }
 
 .primary{
@@ -121,130 +115,11 @@ background:#38bdf8;
 color:#020617;
 }
 
-/* FEATURES */
-
-.features{
-padding:80px 10%;
-text-align:center;
-}
-
-.features h2{
-font-size:40px;
-margin-bottom:50px;
-}
-
-.feature-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:30px;
-}
-
-.card{
-background:#020617;
-padding:30px;
-border-radius:10px;
-border:1px solid #1e293b;
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-8px);
-border-color:#38bdf8;
-}
-
-.card h3{
-margin-bottom:15px;
-color:#38bdf8;
-}
-
-.card p{
-color:#94a3b8;
-}
-
-/* ABOUT */
-
-.about{
-padding:80px 10%;
-display:flex;
-flex-wrap:wrap;
-align-items:center;
-gap:40px;
-}
-
-.about-text{
-flex:1;
-}
-
-.about-text h2{
-font-size:40px;
-margin-bottom:20px;
-}
-
-.about-text p{
-color:#94a3b8;
-}
-
-.about-img{
-flex:1;
-}
-
-.about-img img{
-width:100%;
-border-radius:10px;
-}
-
-/* CONTACT */
-
-.contact{
-padding:80px 10%;
-text-align:center;
-}
-
-.contact h2{
-font-size:40px;
-margin-bottom:30px;
-}
-
-form{
-max-width:500px;
-margin:auto;
-display:flex;
-flex-direction:column;
-gap:15px;
-}
-
-input,textarea{
-padding:12px;
-border-radius:5px;
-border:none;
-background:#020617;
-color:white;
-border:1px solid #1e293b;
-}
-
-textarea{
-resize:none;
-height:120px;
-}
-
-form button{
-background:#38bdf8;
-border:none;
-padding:12px;
-border-radius:6px;
-cursor:pointer;
-font-size:16px;
-}
-
-form button:hover{
-background:#0ea5e9;
-}
-
-/* FOOTER */
+/* Footer */
 
 footer{
 text-align:center;
-padding:20px;
+padding:15px;
 background:#020617;
 border-top:1px solid #1e293b;
 color:#94a3b8;
@@ -260,85 +135,24 @@ color:#94a3b8;
 
 <ul>
 <li><a href="#">Home</a></li>
-<li><a href="#">Features</a></li>
 <li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
 <li><a href="#">Contact</a></li>
 </ul>
 </nav>
 
 <section class="hero">
 
-<h1>Build Your <span>Modern Website</span></h1>
+<h1>Dark Modern Website</h1>
 
 <p>
-A clean and modern dark themed website perfect for startups,
-portfolios and modern businesses.
+A beautiful dark themed website design. Clean, modern and perfect for portfolios, startups or personal websites.
 </p>
 
 <div class="buttons">
 <button class="btn primary">Get Started</button>
-<button class="btn secondary">Explore</button>
+<button class="btn secondary">Learn More</button>
 </div>
-
-</section>
-
-<section class="features">
-
-<h2>Our Features</h2>
-
-<div class="feature-grid">
-
-<div class="card">
-<h3>Fast Performance</h3>
-<p>Optimized design for speed and performance.</p>
-</div>
-
-<div class="card">
-<h3>Modern Design</h3>
-<p>Beautiful dark UI with modern components.</p>
-</div>
-
-<div class="card">
-<h3>Responsive</h3>
-<p>Works perfectly on desktop, tablet and mobile.</p>
-</div>
-
-<div class="card">
-<h3>Easy Customization</h3>
-<p>Clean code structure to modify easily.</p>
-</div>
-
-</div>
-
-</section>
-
-<section class="about">
-
-<div class="about-text">
-<h2>About Our Platform</h2>
-<p>
-We create modern and scalable web designs. Our goal is to help
-developers and startups build beautiful and high performance
-websites with ease.
-</p>
-</div>
-
-<div class="about-img">
-<img src="https://picsum.photos/600/400">
-</div>
-
-</section>
-
-<section class="contact">
-
-<h2>Contact Us</h2>
-
-<form>
-<input type="text" placeholder="Your Name">
-<input type="email" placeholder="Email Address">
-<textarea placeholder="Your Message"></textarea>
-<button type="submit">Send Message</button>
-</form>
 
 </section>
 
@@ -348,3 +162,4 @@ websites with ease.
 
 </body>
 </html>
+```
